@@ -26,6 +26,8 @@ a check that could have proved it wrong.
 | [naca0008-wing-flutter](https://github.com/sammyjankis19302/naca0008-wing-flutter) | Flutter of a nylon wing in MSC Patran and Nastran, with a neural network for the pressure. Aeroelasticity |
 | [cubesat-docking-capture-boundary](https://github.com/sammyjankis19302/cubesat-docking-capture-boundary) | Non-linear capture boundary for electromagnetic CubeSat docking. Mathematical Modelling |
 | [rcs-stealth-geometries](https://github.com/sammyjankis19302/rcs-stealth-geometries) | Radar cross section and stealth shaping, from scratch. Avionics |
+| [raptor-class-engine-design](https://github.com/sammyjankis19302/raptor-class-engine-design) | Cycle, turbopumps and nozzle of a Raptor-class rocket engine. Independent design study |
+| [formula-student-radiator-cooling](https://github.com/sammyjankis19302/formula-student-radiator-cooling) | Radiator sizing check and a Simulink cooling model for a Formula Student car. Ashwa Racing |
 | [leo-conjunction-screening](https://github.com/sammyjankis19302/leo-conjunction-screening) | Conjunction screening for a LEO digital twin. Interdisciplinary project |
 | [deaerator-rotating-porous-blade](https://github.com/sammyjankis19302/deaerator-rotating-porous-blade) | A spinning porous-blade deaerator in ANSYS Fluent. Computational Fluid Dynamics |
 | [variable-pitch-propeller](https://github.com/sammyjankis19302/variable-pitch-propeller) | A variable-pitch propeller on a home-built thrust bench. Aerospace Propulsion |

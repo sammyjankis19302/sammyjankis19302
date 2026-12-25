@@ -23,6 +23,7 @@ a check that could have proved it wrong.
 | | |
 |---|---|
 | [double-wedge-roughness](https://github.com/sammyjankis19302/double-wedge-roughness) | Roughness and the oblique shock on a supersonic double wedge. Gas Dynamics |
+| [naca0008-wing-flutter](https://github.com/sammyjankis19302/naca0008-wing-flutter) | Flutter of a nylon wing in MSC Patran and Nastran, with a neural network for the pressure. Aeroelasticity |
 | [cubesat-docking-capture-boundary](https://github.com/sammyjankis19302/cubesat-docking-capture-boundary) | Non-linear capture boundary for electromagnetic CubeSat docking. Mathematical Modelling |
 | [rcs-stealth-geometries](https://github.com/sammyjankis19302/rcs-stealth-geometries) | Radar cross section and stealth shaping, from scratch. Avionics |
 | [leo-conjunction-screening](https://github.com/sammyjankis19302/leo-conjunction-screening) | Conjunction screening for a LEO digital twin. Interdisciplinary project |
